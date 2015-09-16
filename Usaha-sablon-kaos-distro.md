@@ -1,0 +1,12 @@
+Welcome to the neojetdtg wiki!
+
+Neojet Printer DTG adalah [printer dtg rakitan](http://printerdtg.bajukaospolos.com) yang boleh dibilang memiliki hasil akhir sablon yang tidak kalah jauh dengan printer dtg buildup impor. Printer sablon neojet bisa memberikan hasil presisi tepat dua kali print seperti disyaratkan untuk hasil print kualitas tinggi karena memang dibuat oleh perakit printer berpengalaman. Selain itu ditunjang oleh tinta amerika berkualitas sehingga printhead menjadi lebih awet dan secara bisnis lebih menguntungkan.
+Beberapa printer DTG telah dibangun menggunakan resolusi rendah inkjet industri cetak kepala seperti yang ditemukan di printer format besar digunakan untuk mencetak tanda dan spanduk. Beberapa produsen teknologi inkjet menawarkan produk yang dirancang untuk pencetakan tekstil langsung, memberikan kepala, printer dan tinta. Resolusi dan kecepatan direct-to-garmen printer inkjet telah meningkat sangat selama 8 tahun terakhir (yang langsung ke era garmen umumnya diakui sebagai awal pada kuartal terakhir tahun 2004 ketika Mimaki & US Layar memperkenalkan printer mereka di acara SGIA di Minneapolis).
+
+Langsung ke garmen (DTG) pencetakan ini paling sering diterapkan pada pakaian yang terbuat dari katun atau katun campuran, meskipun perkembangan terbaru dalam teknologi telah memungkinkan untuk kinerja yang unggul pada cahaya berwarna polyester dan kapas / campuran poly. DTG pencetakan pada pakaian gelap membutuhkan pra-mengobati kain untuk mencapai opacity pada pakaian gelap.
+
+Mayoritas printer DTG didorong dari komputer dengan menggunakan perangkat lunak yang dikenal sebagai RIP.
+
+Pusat-pusat pemenuhan besar mendominasi pasar sampai 2007 ketika 'desain Anda sendiri' solusi desainer secara online memasuki pasar dan memungkinkan pusat pemenuhan yang lebih kecil untuk membeli teknologi serupa untuk website mereka sendiri.
+
+Keuntungan utama dari pencetakan DTG adalah kurangnya set-up biaya dan waktu penyelesaian instan tidak terkait dengan metode pencetakan garmen tradisional seperti sablon. Kerugian komparatif DTG adalah pemeliharaan peralatan dan biaya tinta. Perkembangan teknologi tinta telah secara signifikan meningkatkan kinerja tinta dan biaya tinta diturunkan. Teknologi digital printing adalah non-kontak, yang berarti bahwa media cetak tanpa kontak tangan, memungkinkan untuk gambar yang lebih tepat. Hal ini untuk mencegah distorsi gambar yang terjadi di sablon
